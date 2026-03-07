@@ -89,6 +89,43 @@ That's it! Your MCP client can now use these Groq capabilities:
 - 📦 Batch: Process large workloads efficiently
 
 
+## Project Structure
+
+```
+groq-mcp-server/
+├── src/
+│   ├── groq_tts.py         # Text-to-Speech module
+│   ├── groq_stt.py         # Speech-to-Text module
+│   ├── groq_vision.py      # Vision/image analysis
+│   ├── groq_ttt.py         # Chat/text inference
+│   ├── groq_batch.py       # Batch processing
+│   ├── groq_compound.py    # Agentic compound tools
+│   ├── groq_docs.py        # Groq documentation access
+│   └── utils.py            # Shared utilities
+├── scripts/
+│   ├── setup.sh            # Environment setup script
+│   ├── install.sh          # Claude Desktop install script
+│   ├── groq_tts.sh         # TTS CLI helper
+│   ├── groq_stt.sh         # STT CLI helper
+│   ├── groq_vision.sh      # Vision CLI helper
+│   ├── groq_batch.sh       # Batch CLI helper
+│   └── test.sh             # Test runner
+├── tests/                  # Test suite
+├── input/                  # Sample input files
+├── output/                 # Generated output files
+├── server.py               # MCP server entrypoint
+├── config.py               # Claude Desktop config generator
+└── pyproject.toml          # Project metadata
+```
+
+## Environment Variables
+
+| Variable | Description | Required |
+|---|---|---|
+| `GROQ_API_KEY` | Your Groq API key from console.groq.com | Yes |
+| `BASE_OUTPUT_PATH` | Directory where generated files are saved | No (default: `~/Desktop`) |
+
+
 ## Contributing
 
 If you want to contribute or run from source:
